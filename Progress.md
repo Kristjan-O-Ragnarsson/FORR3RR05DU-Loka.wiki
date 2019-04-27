@@ -1,5 +1,5 @@
-| Lang | Done |SC|
-|------|:----:|--|
-|Python|   X  |X |
-|  C++ |   X  |X |
-| Java |   X  |X |
+| Lang |Beg| Done |SC|
+|------|:-:|:----:|--|
+|Python|Yes|   X  |X |
+|  C++ |Yes|   X  |X |
+| Java | No|   X  |X |
