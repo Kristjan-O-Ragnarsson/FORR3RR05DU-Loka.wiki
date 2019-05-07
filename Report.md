@@ -5,5 +5,23 @@
 
 ***
 22/04/19  
-* made cpp builder  
+* began work on cpp builder  
 * began work on python
+
+***
+23/04/19  
+* finishd cpp builder
+
+***
+27/04/19
+* updated README
+
+***
+30/04/19
+* fixed README
+* added to README
+
+***
+03/05/19
+* merged local git to remote rep
+* python builder finished
