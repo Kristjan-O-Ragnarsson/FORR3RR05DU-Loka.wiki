@@ -25,3 +25,13 @@
 03/05/19
 * merged local git to remote rep
 * python builder finished
+
+***
+09/05/19
+* began the query and update for python
+
+***
+10/05/19
+* mostly finished the python
+* mostly finished the cpp
+i have more time today im not finished
